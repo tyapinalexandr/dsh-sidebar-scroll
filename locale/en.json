@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar list scroll",
+    "description": "Lets the sidebar workspace list scroll through every chat and folder. The shell hides that list's own scroller while the column above it can still move, so a long list stops before the last rows. This keeps the list scrollable and gives a finger drag the same path a mouse wheel already has."
+  }
+}

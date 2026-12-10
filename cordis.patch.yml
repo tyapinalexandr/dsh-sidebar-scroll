@@ -1,0 +1,3 @@
+- insert:
+    - id: sidebar-scroll
+      name: '@local/dsh-sidebar-scroll'
